@@ -1,0 +1,17 @@
+/Users/chenchen/ai-course
+├── lab
+│   ├── raw_data
+│   │   ├── exp01_spleen
+│   │   │   └── sample_info.txt
+│   │   └── exp02_lymph_node
+│   │       └── sample_info.txt
+│   ├── README.txt
+│   ├── results
+│   │   └── figures
+│   └── scripts
+│       └── plan.txt
+└── Lesson01
+    ├── notes.txt
+    └── tree.txt
+
+11 directories, 4 files

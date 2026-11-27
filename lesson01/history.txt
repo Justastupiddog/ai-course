@@ -1,0 +1,29 @@
+    1  sw_vers
+    2  sysctk -n machdep.cpu.brand_string
+    3  sysctl -n machdep.cpu.brand_string\n
+    4  uname -m
+    5  groups
+    6  df -h ~
+    7  sw_version
+    8  sw_vers
+    9  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   10  echo >> /Users/chenchen/.zprofile\n    echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/chenchen/.zprofile\n    eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+   11  xcode-select -p
+   12  git --version
+   13  which brew\nbrew --version
+   14  brew doctor
+   15  brew install tree
+   16  mkdir ai-course
+   17  mkdir ai-course/Lesson01
+   18  mkdir -p ai-course/lab/raw_data
+   19  tree ~/ai-course
+   20  mvdir ~/ai-course/Lesson01 ~/ai-course/lesson01
+   21  echo "将淋巴结和脾脏的单细胞流式数据一起leiden聚类、跑umap、用折线图量化比较其中cDC在marker空间分布" >>plan.txt
+   22  cd ..
+   23  mkdir ./results/
+   24  cd ./results
+   25  mkdir ./figures
+   26  cd ..
+   27  cd..
+   28  cd ..
+   29  tree ~/ai-course > ~/ai-course/lesson01/tree.txt
